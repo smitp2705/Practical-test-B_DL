@@ -1,0 +1,12 @@
+tensorflow>=2.16
+keras>=3.0
+opencv-python
+transformers>=4.40,<5
+torch
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scikit-image
+jupyter
