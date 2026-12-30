@@ -1,5 +1,5 @@
 # Deep Learning Practical Exam – Set B
-
+## Video - 'https://drive.google.com/file/d/1ftTO3M7LDHV_GPct1pBGIJ1XFkZl3JvJ/view?usp=drive_link'
 Five basic Deep Learning mini-projects in a single notebook.
 
 ## Steps covered
